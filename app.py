@@ -1708,7 +1708,6 @@ def build_auto_caption(
     condition = html.escape(page_details.get("condition", "").strip()) or paint
     month = MONTH_NAMES_RU[int(car["production_month"])]
     year = int(car["production_year"])
-    mileage = f'{int(car["mileage_km"]):,}'.replace(",", " ")
     price = f"{rounded_total_rub:,}".replace(",", " ")
     contact = html.escape(CONTACT_TELEGRAM)
     try:
@@ -1738,7 +1737,6 @@ def build_auto_caption(
         f"▫️ Двигатель: {engine_display}",
         f"▫️ Коробка передач: {transmission}",
         *power_lines,
-        f"▫️ Пробег: {mileage} км",
         f"▫️ Цвет кузова: {body_color}",
     ]
     if interior_color:
@@ -2234,14 +2232,13 @@ def build_weekly_top_caption(title: str, cars: list[dict]) -> str:
         display_name = model
         if configuration:
             display_name += " " + html.escape(configuration)
-        mileage = f'{int(car["mileage_km"]):,}'.replace(",", " ")
         price = f'{int(car["rounded_total_rub"]):,}'.replace(",", " ")
         transmission = html.escape(compact_transmission(str(car["transmission"])))
         lines.extend(
             [
                 f'{index}. <b>{display_name}</b>',
                 (
-                    f'{int(car["production_year"])} г. • {mileage} км • '
+                    f'{int(car["production_year"])} г. • '
                     f'{int(car["horsepower"])} л.с. • {transmission}'
                 ),
                 f'💰 <b>{price} ₽</b>',
