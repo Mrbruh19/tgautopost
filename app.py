@@ -13,6 +13,7 @@ import shutil
 import tempfile
 import time
 import uuid
+from contextlib import ExitStack
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Iterable
@@ -1944,33 +1945,33 @@ async def send_album_from_job(job_id: str, caption: str) -> list[int]:
     if not BOT_TOKEN or not CHAT_ID:
         raise RuntimeError("TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID не настроены.")
 
-    base_url = get_public_base_url()
-    if not base_url:
-        raise RuntimeError("PUBLIC_BASE_URL или RAILWAY_PUBLIC_DOMAIN не настроен.")
-
-    media = []
-    for index in range(1, 9):
-        item: dict[str, str] = {
-            "type": "photo",
-            "media": f"{base_url}/media/{job_id}/photo_{index}.jpg",
-        }
-        if index == 1:
-            item["caption"] = caption
-            item["parse_mode"] = "HTML"
-        media.append(item)
-
+    job_dir = MEDIA_ROOT / job_id
     telegram_url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMediaGroup"
     try:
-        async with httpx.AsyncClient(
-            timeout=httpx.Timeout(connect=20.0, read=180.0, write=30.0, pool=20.0)
-        ) as client:
-            response = await client.post(
-                telegram_url,
-                data={
-                    "chat_id": CHAT_ID,
-                    "media": json.dumps(media, ensure_ascii=False),
-                },
-            )
+        with ExitStack() as photos:
+            media = []
+            files = {}
+            for index in range(1, 9):
+                path = job_dir / f"photo_{index}.jpg"
+                attachment = f"photo_{index}"
+                files[attachment] = (path.name, photos.enter_context(path.open("rb")), "image/jpeg")
+                item = {"type": "photo", "media": f"attach://{attachment}"}
+                if index == 1:
+                    item["caption"] = caption
+                    item["parse_mode"] = "HTML"
+                media.append(item)
+
+            async with httpx.AsyncClient(
+                timeout=httpx.Timeout(connect=20.0, read=180.0, write=90.0, pool=20.0)
+            ) as client:
+                response = await client.post(
+                    telegram_url,
+                    data={
+                        "chat_id": CHAT_ID,
+                        "media": json.dumps(media, ensure_ascii=False),
+                    },
+                    files=files,
+                )
     except httpx.TimeoutException as exc:
         raise TelegramDeliveryUncertainError(
             "Telegram не ответил вовремя; публикация могла состояться."
