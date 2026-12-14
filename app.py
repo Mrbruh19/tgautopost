@@ -1159,6 +1159,24 @@ def initialize_queue_database() -> None:
                         item["image_file"],
                     ),
                 )
+                # Apply caption edits to queued posts without replaying published posts.
+                caption = item["body"].replace("{contact}", html.escape(CONTACT_TELEGRAM))
+                if len(caption) <= 1024:
+                    connection.execute(
+                        """
+                        UPDATE content_posts
+                        SET body=?,
+                            attempts=CASE WHEN status='failed' THEN 0 ELSE attempts END,
+                            last_error=CASE WHEN status='failed' THEN NULL ELSE last_error END,
+                            status='pending'
+                        WHERE id=? AND body<>?
+                          AND (
+                              status='pending' OR
+                              (status='failed' AND last_error LIKE 'Полезный пост % превышает лимит Telegram:%')
+                          )
+                        """,
+                        (item["body"], item["id"], item["body"]),
+                    )
         else:
             logger.warning("Content seed file is missing: %s", CONTENT_SEED_PATH)
 
