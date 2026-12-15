@@ -1,5 +1,5 @@
 {
-  "source_file": "俄文二手车在售表13.12.2026.xls",
+  "source_file": "俄文二手车在售表13.12.2026(1).xls",
   "replace_active_queue": true,
   "stock_history": [
     {
@@ -1781,23 +1781,59 @@
     {
       "page_url": "http://avtomirhrb.ru/?car_1/3052.html",
       "stock_number": "022840"
+    },
+    {
+      "page_url": "http://avtomirhrb.ru/?car_1/3143.html",
+      "stock_number": "012085"
+    },
+    {
+      "page_url": "http://avtomirhrb.ru/?car_1/3151.html",
+      "stock_number": "991151"
+    },
+    {
+      "page_url": "http://avtomirhrb.ru/?car_1/3144.html",
+      "stock_number": "285279"
+    },
+    {
+      "page_url": "http://avtomirhrb.ru/?car_1/3247.html",
+      "stock_number": "168079"
     }
   ],
   "cars": [
     {
-      "source_row": 14,
-      "page_url": "http://avtomirhrb.ru/?car_1/3143.html",
-      "stock_number": "012085",
-      "model": "Honda Fit",
-      "configuration": "2022 1.5L Chaoxiang Sunroof Edition",
-      "production_year": 2022,
-      "production_month": 11,
-      "mileage_km": 17000,
+      "source_row": 6,
+      "page_url": "http://avtomirhrb.ru/?car_1/3139.html",
+      "stock_number": "118245",
+      "model": "Kia Seltos",
+      "configuration": "2023 1.5L Luxury",
+      "production_year": 2023,
+      "production_month": 10,
+      "mileage_km": 9000,
+      "body_color": "Черный",
+      "interior_color": "Черный",
+      "paint_condition": "Покраска под толщиномер капот",
+      "horsepower": 115,
+      "price_cny": 119800,
+      "engine_cc": 1497,
+      "engine_display": "бензиновый, 1,5 л",
+      "status": "Готово",
+      "transmission": "вариатор (CVT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 17,
+      "page_url": "http://avtomirhrb.ru/?car_1/3152.html",
+      "stock_number": "027318",
+      "model": "Honda XRV",
+      "configuration": "2023 1.5L Thermal Edition",
+      "production_year": 2023,
+      "production_month": 3,
+      "mileage_km": 31000,
       "body_color": "Белый",
       "interior_color": "Чёрный",
       "paint_condition": "Оригинальный цвет",
-      "horsepower": 131,
-      "price_cny": 69800,
+      "horsepower": 124,
+      "price_cny": 105800,
       "engine_cc": 1498,
       "engine_display": "бензиновый, 1,5 л",
       "status": "Готово",
@@ -1805,63 +1841,23 @@
       "publish_priority": 0
     },
     {
-      "source_row": 99,
-      "page_url": "http://avtomirhrb.ru/?car_1/3151.html",
-      "stock_number": "991151",
-      "model": "Toyota Yaris L",
-      "configuration": "2021 1.5L Luxury",
+      "source_row": 204,
+      "page_url": "http://avtomirhrb.ru/?car_1/3179.html",
+      "stock_number": "350602",
+      "model": "Haval M6",
+      "configuration": "2023 1.5T Luxury Smart Connect",
       "production_year": 2023,
-      "production_month": 3,
-      "mileage_km": 30000,
-      "body_color": "Белый",
-      "interior_color": "Чёрный",
-      "paint_condition": "Оригинальный цвет",
-      "horsepower": 112,
-      "price_cny": 72800,
-      "engine_cc": 1496,
-      "engine_display": "бензиновый, 1,5 л",
-      "status": "Готово",
-      "transmission": "вариатор (CVT)",
-      "publish_priority": 0
-    },
-    {
-      "source_row": 148,
-      "page_url": "http://avtomirhrb.ru/?car_1/3144.html",
-      "stock_number": "285279",
-      "model": "Mazda 3",
-      "configuration": "2023 2.0L Automatic “Zhiyao” Edition",
-      "production_year": 2023,
-      "production_month": 8,
-      "mileage_km": 49000,
-      "body_color": "Белый",
-      "interior_color": "Чёрный",
-      "paint_condition": "Оригинальный цвет",
-      "horsepower": 158,
-      "price_cny": 85800,
-      "engine_cc": 1998,
-      "engine_display": "бензиновый атмосферный, 2,0 л",
-      "status": "Готово",
-      "transmission": "6-ступенчатая автоматическая (AT)",
-      "publish_priority": 0
-    },
-    {
-      "source_row": 177,
-      "page_url": "http://avtomirhrb.ru/?car_1/3247.html",
-      "stock_number": "168079",
-      "model": "Subaru Forester",
-      "configuration": "2022 2.0i Luxury Edition EyeSight",
-      "production_year": 2022,
-      "production_month": 8,
-      "mileage_km": 47000,
-      "body_color": "Зеленый",
+      "production_month": 1,
+      "mileage_km": 38000,
+      "body_color": "Черный",
       "interior_color": "Черный",
       "paint_condition": "Оригинальный цвет",
-      "horsepower": 154,
-      "price_cny": 225800,
-      "engine_cc": 1995,
-      "engine_display": "бензиновый атмосферный, 2,0 л",
+      "horsepower": 150,
+      "price_cny": 73800,
+      "engine_cc": 1497,
+      "engine_display": "бензиновый турбированный, 1,5 л",
       "status": "Готово",
-      "transmission": "вариатор Lineartronic (CVT)",
+      "transmission": "7-ступенчатая роботизированная DCT",
       "publish_priority": 0
     }
   ],
@@ -1871,42 +1867,35 @@
       "page_url": "http://avtomirhrb.ru/?car_1/2732.html",
       "model": "Kia KX1",
       "configuration": "2021 1.4L Fun Sunroof",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 3,
       "page_url": "http://avtomirhrb.ru/?car_1/2931.html",
       "model": "Kia KX1",
       "configuration": "2021 1.4L Fun Sunroof",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 4,
       "page_url": "http://avtomirhrb.ru/?car_1/2968.html",
       "model": "Kia K3",
       "configuration": "2024 1.5L Luxury Smart Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 5,
       "page_url": "http://avtomirhrb.ru/?car_1/2973.html",
       "model": "Kia K3",
       "configuration": "2023 1.4T Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
-    },
-    {
-      "source_row": 6,
-      "page_url": "http://avtomirhrb.ru/?car_1/3139.html",
-      "model": "Kia Seltos",
-      "configuration": "2023 1.5L Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 7,
       "page_url": "http://avtomirhrb.ru/?car_1/3188.html",
       "model": "Kia Seltos",
       "configuration": "2023 1.5L Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 8,
@@ -1927,21 +1916,21 @@
       "page_url": "http://avtomirhrb.ru/?car_1/2872.html",
       "model": "Hyundai Elantra",
       "configuration": "2023 1.5L Elite Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 11,
       "page_url": "http://avtomirhrb.ru/?car_1/3231.html",
       "model": "Hyundai ix35",
       "configuration": "2021 240T Leading Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 12,
       "page_url": "http://avtomirhrb.ru/?car_1/3096.html",
       "model": "Honda Fit",
       "configuration": "2021 1.5L Chao Yue Max Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 13,
@@ -1951,67 +1940,67 @@
       "reason": "Позиция не отмечена как готовая"
     },
     {
+      "source_row": 14,
+      "page_url": "http://avtomirhrb.ru/?car_1/3143.html",
+      "model": "Honda Fit",
+      "configuration": "2022 1.5L Chaoxiang Sunroof Edition",
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
+    },
+    {
       "source_row": 15,
       "page_url": "http://avtomirhrb.ru/?car_1/3098.html",
       "model": "Honda life",
       "configuration": "2021 1.5L Fun Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 16,
       "page_url": "http://avtomirhrb.ru/?car_1/3074.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Thermal Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
-    },
-    {
-      "source_row": 17,
-      "page_url": "http://avtomirhrb.ru/?car_1/3152.html",
-      "model": "Honda XRV",
-      "configuration": "2023 1.5L Thermal Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 18,
       "page_url": "http://avtomirhrb.ru/?car_1/3155.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Thermal Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 19,
       "page_url": "http://avtomirhrb.ru/?car_1/3112.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Thermal Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 20,
       "page_url": "http://avtomirhrb.ru/?car_1/3002.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Trend Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 21,
       "page_url": "http://avtomirhrb.ru/?car_1/3110.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Trend Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 22,
       "page_url": "http://avtomirhrb.ru/?car_1/3125.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Trend Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 23,
       "page_url": "http://avtomirhrb.ru/?car_1/3258.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Trend Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 24,
@@ -2025,14 +2014,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3187.html",
       "model": "Honda XRV",
       "configuration": "2024 1.5L Trend Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 26,
       "page_url": "http://avtomirhrb.ru/?car_1/3080.html",
       "model": "Honda XRV",
       "configuration": "2024 1.5L Sincerity Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 27,
@@ -2053,7 +2042,7 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3224.html",
       "model": "Honda Vezel",
       "configuration": "2023 1.5L Pioneer Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 30,
@@ -2074,28 +2063,28 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3253.html",
       "model": "Honda Vezel",
       "configuration": "2023 1.5L Tech Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 33,
       "page_url": "http://avtomirhrb.ru/?car_1/2785.html",
       "model": "Honda Envix",
       "configuration": "2022 180T Comfort Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 34,
       "page_url": "http://avtomirhrb.ru/?car_1/3073.html",
       "model": "Honda Civic",
       "configuration": "2022 180T Shangqing Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 35,
       "page_url": "http://avtomirhrb.ru/?car_1/3221.html",
       "model": "Honda Civic",
       "configuration": "2022 180T Shangqing Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 36,
@@ -2109,14 +2098,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3027.html",
       "model": "Volkswagen Golf",
       "configuration": "2023 280TSI DSG R-Line Lite",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 38,
       "page_url": "http://avtomirhrb.ru/?car_1/2975.html",
       "model": "Volkswagen Golf",
       "configuration": "2023 280TSI DSG R-Line Lite",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 39,
@@ -2130,14 +2119,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3164.html",
       "model": "Volkswagen Bora",
       "configuration": "2023 280T Zunxing Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 41,
       "page_url": "http://avtomirhrb.ru/?car_1/2947.html",
       "model": "Volkswagen Tayron",
       "configuration": "2022 280T 2WD Luxury Smart Connect",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 42,
@@ -2158,7 +2147,7 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3133.html",
       "model": "Volkswagen Tayron",
       "configuration": "2022 280T 2WD Luxury Smart Connect",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 45,
@@ -2172,14 +2161,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3207.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 47,
       "page_url": "http://avtomirhrb.ru/?car_1/2957.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 48,
@@ -2193,56 +2182,56 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3185.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 50,
       "page_url": "http://avtomirhrb.ru/?car_1/3092.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 51,
       "page_url": "http://avtomirhrb.ru/?car_1/3101.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 52,
       "page_url": "http://avtomirhrb.ru/?car_1/2937.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 53,
       "page_url": "http://avtomirhrb.ru/?car_1/3086.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 54,
       "page_url": "http://avtomirhrb.ru/?car_1/3075.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 55,
       "page_url": "http://avtomirhrb.ru/?car_1/3134.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 56,
       "page_url": "http://avtomirhrb.ru/?car_1/3019.html",
       "model": "Volkswagen Tayron",
       "configuration": "2023 280T 2WD Luxury Plus Advanced",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 57,
@@ -2263,14 +2252,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/2832.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2023 280T 2WD Time Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 60,
       "page_url": "http://avtomirhrb.ru/?car_1/3121.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2023 280T FWD Shiguang Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 61,
@@ -2284,70 +2273,70 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3154.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2022 280T FWD Shiguang Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 63,
       "page_url": "http://avtomirhrb.ru/?car_1/3043.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2024 280T 2WD Time Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 64,
       "page_url": "http://avtomirhrb.ru/?car_1/3161.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2024 280T 2WD Time Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 65,
       "page_url": "http://avtomirhrb.ru/?car_1/3085.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2022 280T 2WD Comfort Plus",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 66,
       "page_url": "http://avtomirhrb.ru/?car_1/3103.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2022 280T 2WD Comfort Plus",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 67,
       "page_url": "http://avtomirhrb.ru/?car_1/2863.html",
       "model": "Volkswagen T-Roc",
       "configuration": "2022 280T 2WD Comfort Plus",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 68,
       "page_url": "http://avtomirhrb.ru/?car_1/3023.html",
       "model": "Volkswagen Tacqua",
       "configuration": "2021 1.5L AT Joy Smart Connect",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 69,
       "page_url": "http://avtomirhrb.ru/?car_1/3126.html",
       "model": "Volkswagen Tacqua",
       "configuration": "2021 1.5L AT Joy Smart Connect",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 70,
       "page_url": "http://avtomirhrb.ru/?car_1/3123.html",
       "model": "Volkswagen Tacqua",
       "configuration": "2023 1.5L AT Joy Smart Connect",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 71,
       "page_url": "http://avtomirhrb.ru/?car_1/3184.html",
       "model": "Volkswagen Tharu",
       "configuration": "2022 280T 2WD Comfort",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 72,
@@ -2361,7 +2350,7 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3044.html",
       "model": "Volkswagen Tharu",
       "configuration": "2022 280T 2WD Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 74,
@@ -2389,14 +2378,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3219.html",
       "model": "Volkswagen Tharu",
       "configuration": "2022 280T 2WD Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 78,
       "page_url": "http://avtomirhrb.ru/?car_1/3100.html",
       "model": "Volkswagen Tharu",
       "configuration": "2022 280T 2WD Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 79,
@@ -2410,7 +2399,7 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3149.html",
       "model": "Volkswagen Tharu",
       "configuration": "2022 280T 2WD Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 81,
@@ -2424,56 +2413,56 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3222.html",
       "model": "Volkswagen Sagitar",
       "configuration": "2023 280T Beyond Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 83,
       "page_url": "http://avtomirhrb.ru/?car_1/3010.html",
       "model": "Volkswagen Sagitar",
       "configuration": "2023 200T Exceed Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 84,
       "page_url": "http://avtomirhrb.ru/?car_1/3238.html",
       "model": "Volkswagen Sagitar",
       "configuration": "2023 280T Beyond Plus",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 85,
       "page_url": "http://avtomirhrb.ru/?car_1/3252.html",
       "model": "Volkswagen Sagitar",
       "configuration": "2023 280T Beyond Plus",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 86,
       "page_url": "http://avtomirhrb.ru/?car_1/3150.html",
       "model": "Volkswagen Sagitar",
       "configuration": "2023 280T Beyond Lite",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 87,
       "page_url": "http://avtomirhrb.ru/?car_1/2775.html",
       "model": "Volkswagen Magotan",
       "configuration": "2023 2M Commemorative Edition 280T Comfort",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 88,
       "page_url": "http://avtomirhrb.ru/?car_1/2814.html",
       "model": "Volkswagen Magotan",
       "configuration": "2023 2M Commemorative Edition 280T Comfort",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 89,
       "page_url": "http://avtomirhrb.ru/?car_1/2929.html",
       "model": "Volkswagen Magotan",
       "configuration": "2023 2M Commemorative Edition 280T Comfort",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 90,
@@ -2487,21 +2476,21 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3007.html",
       "model": "Volkswagen Lavida",
       "configuration": "2024 1.5L Automatic Starry Sky Five Million Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 92,
       "page_url": "http://avtomirhrb.ru/?car_1/2940.html",
       "model": "Volkswagen Lavida",
       "configuration": "2024 1.5L Automatic Starry Sky Five Million Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 93,
       "page_url": "http://avtomirhrb.ru/?car_1/3167.html",
       "model": "Volkswagen Lamando L",
       "configuration": "2024 280T Cool Spicy Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 94,
@@ -2515,161 +2504,168 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3039.html",
       "model": "Volkswagen Lamando L",
       "configuration": "2023 280T Super Spicy Flagship Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 96,
       "page_url": "http://avtomirhrb.ru/?car_1/2868.html",
       "model": "Toyota Levin",
       "configuration": "2022 185T CVT Sport Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 97,
       "page_url": "http://avtomirhrb.ru/?car_1/2812.html",
       "model": "Toyota Levin ",
       "configuration": "2023 185T Sport Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 98,
       "page_url": "http://avtomirhrb.ru/?car_1/3200.html",
       "model": "Toyota Levin",
       "configuration": "2022 1.8H E-CVT Luxury Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
+    },
+    {
+      "source_row": 99,
+      "page_url": "http://avtomirhrb.ru/?car_1/3151.html",
+      "model": "Toyota Yaris L",
+      "configuration": "2021 1.5L Luxury",
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 100,
       "page_url": "http://avtomirhrb.ru/?car_1/3172.html",
       "model": "Toyota Yaris L",
       "configuration": "2022 1.5L Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 101,
       "page_url": "http://avtomirhrb.ru/?car_1/3181.html",
       "model": "Toyota Yaris L",
       "configuration": "2022 1.5L Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 102,
       "page_url": "http://avtomirhrb.ru/?car_1/3209.html",
       "model": "Toyota Yaris L",
       "configuration": "2022 1.5L Luxury",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 103,
       "page_url": "http://avtomirhrb.ru/?car_1/2652.html",
       "model": "Toyota Corolla",
       "configuration": "2021 1.2T Elite",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 104,
       "page_url": "http://avtomirhrb.ru/?car_1/2951.html",
       "model": "Toyota Corolla",
       "configuration": "2021 1.5T Elite Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 105,
       "page_url": "http://avtomirhrb.ru/?car_1/2905.html",
       "model": "Toyota Corolla",
       "configuration": "2023 1.2T Elite",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 106,
       "page_url": "http://avtomirhrb.ru/?car_1/3140.html",
       "model": "Toyota Corolla",
       "configuration": "2023 1.2T Pioneer Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 107,
       "page_url": "http://avtomirhrb.ru/?car_1/2904.html",
       "model": "Toyota Vios",
       "configuration": "2022 1.5L 20th Anniversary Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 108,
       "page_url": "http://avtomirhrb.ru/?car_1/2909.html",
       "model": "Toyota Vios",
       "configuration": "2022 1.5L 20th Anniversary Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 109,
       "page_url": "http://avtomirhrb.ru/?car_1/2450.html",
       "model": "Toyota BZ3X",
       "configuration": "25 Model 520 Pro+ LiDAR Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 110,
       "page_url": "http://avtomirhrb.ru/?car_1/2699.html",
       "model": "Lixiang L9",
       "configuration": "26 Model Livis",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 111,
       "page_url": "http://avtomirhrb.ru/?car_1/2533.html",
       "model": "BMW mini",
       "configuration": "2022 Countryman 1.5T JCW",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 112,
       "page_url": "http://avtomirhrb.ru/?car_1/3174.html",
       "model": "BMW X1",
       "configuration": "2022 20Li Fashion Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 113,
       "page_url": "http://avtomirhrb.ru/?car_1/3226.html",
       "model": "BMW X1",
       "configuration": "2022 20Li Premium Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 114,
       "page_url": "http://avtomirhrb.ru/?car_1/3146.html",
       "model": "BMW X1",
       "configuration": "2022 20Li Premium Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 115,
       "page_url": "http://avtomirhrb.ru/?car_1/3196.html",
       "model": "BMW X1",
       "configuration": "2023 20Li X Design Package",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 116,
       "page_url": "http://avtomirhrb.ru/?car_1/3240.html",
       "model": "BMW X1",
       "configuration": "2023 20Li X Design Package",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 117,
       "page_url": "http://avtomirhrb.ru/?car_1/3176.html",
       "model": "BMW 1 Series",
       "configuration": "2023 120i M Sport Night Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 118,
       "page_url": "http://avtomirhrb.ru/?car_1/3091.html",
       "model": "BMW 3 Series",
       "configuration": "2023 320LiM Sport Package",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 119,
@@ -2690,70 +2686,70 @@
       "page_url": "http://avtomirhrb.ru/?car_1/2593.html",
       "model": "Mercedes-Benz A-Class",
       "configuration": "2023 180L Sport",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 122,
       "page_url": "http://avtomirhrb.ru/?car_1/3162.html",
       "model": "Mercedes-Benz A-Class",
       "configuration": "2023 180L",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 123,
       "page_url": "http://avtomirhrb.ru/?car_1/2890.html",
       "model": "Mercedes-Benz C-Class",
       "configuration": "2021 C200L Fashion Sport",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 124,
       "page_url": "http://avtomirhrb.ru/?car_1/2862.html",
       "model": "Mercedes-Benz C-Class",
       "configuration": "2021 C200L Fashion Sport",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 125,
       "page_url": "http://avtomirhrb.ru/?car_1/3008.html",
       "model": "Mercedes-Benz C-Class",
       "configuration": "2021 C200L Fashion Sport",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 126,
       "page_url": "http://avtomirhrb.ru/?car_1/2240.html",
       "model": "Mercedes-Benz GLA",
       "configuration": "2022 180L Sport",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 127,
       "page_url": "http://avtomirhrb.ru/?car_1/2934.html",
       "model": "Mercedes-Benz GLB",
       "configuration": "2020 180 Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 128,
       "page_url": "http://avtomirhrb.ru/?car_1/2991.html",
       "model": "Mercedes-Benz GLB",
       "configuration": "2021 180 Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 129,
       "page_url": "http://avtomirhrb.ru/?car_1/3243.html",
       "model": "AUDI Q2",
       "configuration": "2023 35T Fashion Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 130,
       "page_url": "http://avtomirhrb.ru/?car_1/3132.html",
       "model": "AUDI Q3",
       "configuration": "2022 35T Fashion Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 131,
@@ -2767,7 +2763,7 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3118.html",
       "model": "AUDI Q3",
       "configuration": "2023 35T Fashion Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 133,
@@ -2788,7 +2784,7 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3138.html",
       "model": "AUDI Q3",
       "configuration": "2023 35T Fashion Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 136,
@@ -2816,7 +2812,7 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3111.html",
       "model": "AUDI Q3",
       "configuration": "2023 35T Fashion Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 140,
@@ -2837,35 +2833,35 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3127.html",
       "model": "AUDI Q3",
       "configuration": "2023 35T Fashion Dynamic Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 143,
       "page_url": "http://avtomirhrb.ru/?car_1/3117.html",
       "model": "AUDI А3",
       "configuration": "2023 35T Fashion Sport Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 144,
       "page_url": "http://avtomirhrb.ru/?car_1/3050.html",
       "model": "AUDI А3L",
       "configuration": "2023 35T Fashion Sport",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 145,
       "page_url": "http://avtomirhrb.ru/?car_1/2418.html",
       "model": "AUDI А3L",
       "configuration": "2022 35T RS Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 146,
       "page_url": "http://avtomirhrb.ru/?car_1/3109.html",
       "model": "Mazda 3",
       "configuration": "2022 2.0L Automatic “Zhiya” Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 147,
@@ -2875,67 +2871,74 @@
       "reason": "Позиция не отмечена как готовая"
     },
     {
+      "source_row": 148,
+      "page_url": "http://avtomirhrb.ru/?car_1/3144.html",
+      "model": "Mazda 3",
+      "configuration": "2023 2.0L Automatic “Zhiyao” Edition",
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
+    },
+    {
       "source_row": 149,
       "page_url": "http://avtomirhrb.ru/?car_1/3148.html",
       "model": "Mazda 3",
       "configuration": "2023 2.0L Automatic “Zhiyao” Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 150,
       "page_url": "http://avtomirhrb.ru/?car_1/3147.html",
       "model": "Mazda CX-4",
       "configuration": "2021 2.0L FWD Skyactiv Vitality Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 151,
       "page_url": "http://avtomirhrb.ru/?car_1/3066.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 152,
       "page_url": "http://avtomirhrb.ru/?car_1/3076.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 153,
       "page_url": "http://avtomirhrb.ru/?car_1/3186.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 154,
       "page_url": "http://avtomirhrb.ru/?car_1/3235.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 155,
       "page_url": "http://avtomirhrb.ru/?car_1/2984.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 156,
       "page_url": "http://avtomirhrb.ru/?car_1/3082.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 157,
       "page_url": "http://avtomirhrb.ru/?car_1/3129.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 158,
@@ -2956,42 +2959,42 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3217.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT FWD Comfort",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 161,
       "page_url": "http://avtomirhrb.ru/?car_1/3124.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT FWD Comfort",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 162,
       "page_url": "http://avtomirhrb.ru/?car_1/3014.html",
       "model": "Mazda CX-5",
       "configuration": "2022 2.0L AT 2WD Smart Elegant",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 163,
       "page_url": "http://avtomirhrb.ru/?car_1/3095.html",
       "model": "Mazda CX-5",
       "configuration": "2022 2.0L AT 2WD Smart Elegant",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 164,
       "page_url": "http://avtomirhrb.ru/?car_1/3097.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart Elegant pro",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 165,
       "page_url": "http://avtomirhrb.ru/?car_1/2930.html",
       "model": "Mazda CX-30",
       "configuration": "2021 2.0L Automatic Jiayue Trim",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 166,
@@ -3005,14 +3008,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/2964.html",
       "model": "Mazda CX-50",
       "configuration": "2023 2.0L Leading Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 168,
       "page_url": "http://avtomirhrb.ru/?car_1/2995.html",
       "model": "Mazda CX-50",
       "configuration": "2023 2.0L Leading Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 169,
@@ -3026,35 +3029,35 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3173.html",
       "model": "Mazda CX-50",
       "configuration": "2023 2.0L Leading Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 171,
       "page_url": "http://avtomirhrb.ru/?car_1/3036.html",
       "model": "Nissan Qashqai",
       "configuration": "2022 2.0L Luxury Navigation Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 172,
       "page_url": "http://avtomirhrb.ru/?car_1/3157.html",
       "model": "Nissan Qashqai",
       "configuration": "2023 Classic 2.0L XV Comfort Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 173,
       "page_url": "http://avtomirhrb.ru/?car_1/3021.html",
       "model": "Chery Tiggo 7plus",
       "configuration": "2022 1.5T Premium",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 174,
       "page_url": "http://avtomirhrb.ru/?car_1/3168.html",
       "model": "Geely Emgrand S",
       "configuration": "2023 4th Generation Champion Edition 1.5L Flagship",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 175,
@@ -3071,60 +3074,67 @@
       "reason": "Позиция не отмечена как готовая"
     },
     {
+      "source_row": 177,
+      "page_url": "http://avtomirhrb.ru/?car_1/3247.html",
+      "model": "Subaru Forester",
+      "configuration": "2022 2.0i Luxury Edition EyeSight",
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
+    },
+    {
       "source_row": 178,
       "page_url": "http://avtomirhrb.ru/?car_1/3032.html",
       "model": "Subaru Forester",
       "configuration": "2022 2.0i Luxury Edition EyeSight",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 179,
       "page_url": "http://avtomirhrb.ru/?car_1/3034.html",
       "model": "Subaru Forester",
       "configuration": "2022 2.0i Flagship Edition EyeSight",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 180,
       "page_url": "http://avtomirhrb.ru/?car_1/3204.html",
       "model": "Subaru Forester",
       "configuration": "2022 2.0i Flagship Edition EyeSight",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 181,
       "page_url": "http://avtomirhrb.ru/?car_1/3128.html",
       "model": "Jetour X70PLUS",
       "configuration": "2023 1.5T Brave PLUS 5-Seater",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 182,
       "page_url": "http://avtomirhrb.ru/?car_1/3248.html",
       "model": "Jetour X70PLUS",
       "configuration": "2023 1.5T Brave PLUS 5-Seater",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 183,
       "page_url": "http://avtomirhrb.ru/?car_1/3115.html",
       "model": "Jetour X70PLUS",
       "configuration": "2023 1.5T Brave PLUS 5-Seater",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 184,
       "page_url": "http://avtomirhrb.ru/?car_1/3046.html",
       "model": "Jetour X70PLUS",
       "configuration": "2023 1.5T Brave PLUS 7-Seater",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 185,
       "page_url": "http://avtomirhrb.ru/?car_1/3230.html",
       "model": "Jetour X70PLUS",
       "configuration": "2023 1.5T Brave PLUS 7-Seater",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 186,
@@ -3145,49 +3155,49 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3250.html",
       "model": "Jetour Dasheng",
       "configuration": "2023 1.5T Xingyao Pro",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 189,
       "page_url": "http://avtomirhrb.ru/?car_1/2892.html",
       "model": "Changan CS35PLUS",
       "configuration": "2023 Enjoy Edition 1.4T Luxury Model",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 190,
       "page_url": "http://avtomirhrb.ru/?car_1/2993.html",
       "model": "Changan CS35PLUS",
       "configuration": "2023 Enjoy Edition 1.4T Premium",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 191,
       "page_url": "http://avtomirhrb.ru/?car_1/2903.html",
       "model": "Lexus NX200",
       "configuration": "2020 200 FWD Fengxing Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 192,
       "page_url": "http://avtomirhrb.ru/?car_1/3213.html",
       "model": "GAC Trumpchi M6",
       "configuration": "2021 270T AT Luxury Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 193,
       "page_url": "http://avtomirhrb.ru/?car_1/3136.html",
       "model": "Jetta VS5",
       "configuration": "2023 280TAutomaticJoy Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 194,
       "page_url": "http://avtomirhrb.ru/?car_1/3220.html",
       "model": "Jetta VS7",
       "configuration": "2023 280TAutomaticJoy Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 195,
@@ -3201,28 +3211,28 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3249.html",
       "model": "Jetta VS7",
       "configuration": "2022 280T Automatic High-Gloss Honor Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 197,
       "page_url": "http://avtomirhrb.ru/?car_1/3120.html",
       "model": "Haval H6",
       "configuration": "2023 1.5T AT Champion",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 198,
       "page_url": "http://avtomirhrb.ru/?car_1/3122.html",
       "model": "Haval H6",
       "configuration": "2023 1.5T AT Champion",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 199,
       "page_url": "http://avtomirhrb.ru/?car_1/3158.html",
       "model": "Haval H6",
       "configuration": "2023 1.5T AT Champion",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 200,
@@ -3236,49 +3246,42 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3234.html",
       "model": "Haval H6",
       "configuration": "2023 Guochao 1.5T AT Urban",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 202,
       "page_url": "http://avtomirhrb.ru/?car_1/3239.html",
       "model": "Haval H6",
       "configuration": "2023 Guochao 1.5T AT Urban",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 203,
       "page_url": "http://avtomirhrb.ru/?car_1/3131.html",
       "model": "Haval M6",
       "configuration": "2021 1.5T Luxury Smart Connect",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
-    },
-    {
-      "source_row": 204,
-      "page_url": "http://avtomirhrb.ru/?car_1/3179.html",
-      "model": "Haval M6",
-      "configuration": "2023 1.5T Luxury Smart Connect",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 205,
       "page_url": "http://avtomirhrb.ru/?car_1/2578.html",
       "model": "Haval Cool Dog",
       "configuration": "2022 1.5T FWD Trendy Sound",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 206,
       "page_url": "http://avtomirhrb.ru/?car_1/3108.html",
       "model": "Chevrolet Orlando",
       "configuration": "2020 Redline 530T Mild Hybrid Automatic \"Zongxiang\" Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 207,
       "page_url": "http://avtomirhrb.ru/?car_1/3159.html",
       "model": "Chevrolet Orlando",
       "configuration": "2020 Mild Hybrid Redline 530T AT Zongxiang Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 208,
@@ -3292,14 +3295,14 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3077.html",
       "model": "Chevrolet Monza",
       "configuration": "2023 1.5L Dual-Clutch “Yuexiang” Edition",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 210,
       "page_url": "http://avtomirhrb.ru/?car_1/3052.html",
       "model": "BAW M7",
       "configuration": "2023 2.0L Automatic Long-Wheelbase Business Edition 7-Seater",
-      "reason": "Не отобран для очереди при сверке моделей и характеристик"
+      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 211,
