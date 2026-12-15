@@ -2350,7 +2350,9 @@ def ensure_slot_record(slot: datetime) -> sqlite3.Row:
     return row
 
 
-def choose_car_for_slot(slot: datetime) -> sqlite3.Row | None:
+def choose_car_for_slot(
+    slot: datetime, deferred_car_ids: set[int] | None = None,
+) -> sqlite3.Row | None:
     timezone = ZoneInfo(AUTO_PUBLISH_TZ)
     now = datetime.now(timezone)
     slot_key = slot.isoformat()
@@ -2414,9 +2416,22 @@ def choose_car_for_slot(slot: datetime) -> sqlite3.Row | None:
             ).fetchall()
             safe = [
                 row for row in pending
-                if is_safe_for_automatic_price(row, slot.date())
+                if (deferred_car_ids is None or int(row["id"]) not in deferred_car_ids)
+                and is_safe_for_automatic_price(row, slot.date())
                 and normalize_car_model(str(row["model"])) != last_model
             ]
+            if not safe and deferred_car_ids:
+                retry_at = now + timedelta(minutes=AUTO_PUBLISH_RETRY_MINUTES)
+                connection.execute(
+                    """
+                    UPDATE publish_slots
+                    SET status='failed', car_id=NULL, retry_at=?
+                    WHERE slot_key=?
+                    """,
+                    (retry_at.isoformat(), slot_key),
+                )
+                connection.commit()
+                return None
             if not safe:
                 connection.execute(
                     """
@@ -2985,97 +3000,127 @@ async def process_content_slot(slot: datetime) -> None:
 
 async def process_scheduled_slot(slot: datetime) -> None:
     async with AUTO_PUBLISH_LOCK:
-        slot_row = ensure_slot_record(slot)
-        car = choose_car_for_slot(slot)
-        if car is None:
-            return
+        deferred_car_ids: set[int] = set()
+        while True:
+            slot_row = ensure_slot_record(slot)
+            car = choose_car_for_slot(slot, deferred_car_ids)
+            if car is None:
+                return
 
-        job_id = uuid.uuid4().hex
-        job_dir = MEDIA_ROOT / job_id
-        job_dir.mkdir(parents=True, exist_ok=False)
+            job_id = uuid.uuid4().hex
+            job_dir = MEDIA_ROOT / job_id
+            job_dir.mkdir(parents=True, exist_ok=False)
 
-        vk_post_id = (
-            int(slot_row["vk_post_id"])
-            if slot_row["vk_post_id"] is not None
-            else None
-        )
-        try:
-            cny_rub, eur_rub = await fetch_cbr_rates(slot.date())
-            price = calculate_final_price(car, slot.date(), cny_rub, eur_rub)
-
-            async with PREPARE_LOCK:
-                photos, page_details = await download_selected_eight_images(
-                    car["page_url"],
-                    job_dir,
-                )
-                caption = build_auto_caption(
-                    car,
-                    int(price["rounded_total_rub"]),
-                    page_details,
-                )
-                metadata = {
-                    "job_id": job_id,
-                    "page_url": car["page_url"],
-                    "created_at": int(time.time()),
-                    "public_base_url": get_public_base_url(),
-                    "photos": photos,
-                    "page_details": page_details,
-                    "auto_publish": True,
-                    "car_id": int(car["id"]),
-                    "slot": slot.isoformat(),
-                    "cny_rub": cny_rub,
-                    "eur_rub": eur_rub,
-                    "rounded_total_rub": int(price["rounded_total_rub"]),
-                }
-                (job_dir / "metadata.json").write_text(
-                    json.dumps(metadata, ensure_ascii=False, indent=2),
-                    encoding="utf-8",
-                )
-
-            if VK_AUTO_PUBLISH_ENABLED and vk_post_id is None:
-                vk_post_id = await send_vk_post_from_job(
-                    job_id,
-                    caption,
-                    deduplication_key=f"{slot.isoformat()}:{int(car['id'])}",
-                )
-                mark_vk_delivery(slot, int(car["id"]), vk_post_id)
-                logger.info(
-                    "Auto-published %s to VK for slot %s; VK post ID: %s",
-                    car["model"], slot.isoformat(), vk_post_id,
-                )
-
-            message_ids = await send_album_from_job(job_id, caption)
-            mark_slot_success(
-                slot,
-                int(car["id"]),
-                message_ids,
-                vk_post_id,
+            vk_post_id = (
+                int(slot_row["vk_post_id"])
+                if slot_row["vk_post_id"] is not None
+                else None
             )
             try:
-                save_instagram_album(job_dir, car, int(price["rounded_total_rub"]), message_ids)
-            except Exception:
-                logger.exception("Could not archive confirmed Telegram album for Instagram")
-            logger.info(
-                "Auto-published %s for slot %s; Telegram IDs: %s; VK ID: %s",
-                car["model"], slot.isoformat(), message_ids, vk_post_id,
-            )
-        except SourceTemporarilyUnavailable as exc:
-            logger.warning("Source unavailable for slot %s: %s", slot.isoformat(), exc.detail)
-            mark_slot_failure(slot, int(car["id"]), exc.detail, source_unavailable=True)
-        except TelegramDeliveryUncertainError as exc:
-            logger.exception("Telegram delivery status is uncertain")
-            mark_slot_uncertain(slot, int(car["id"]), str(exc))
-        except Exception as exc:
-            logger.exception("Automatic publication failed")
-            mark_slot_failure(
-                slot,
-                int(car["id"]),
-                f"{exc.__class__.__name__}: {str(exc)[:900]}",
-                permanent=is_permanent_source_error(exc),
-                preserve_car=vk_post_id is not None,
-            )
-        finally:
-            gc.collect()
+                cny_rub, eur_rub = await fetch_cbr_rates(slot.date())
+                price = calculate_final_price(car, slot.date(), cny_rub, eur_rub)
+
+                async with PREPARE_LOCK:
+                    try:
+                        photos, page_details = await download_selected_eight_images(
+                            car["page_url"],
+                            job_dir,
+                        )
+                    except Exception as exc:
+                        permanent = is_permanent_source_error(exc)
+                        temporary = isinstance(exc, SourceTemporarilyUnavailable)
+                        if vk_post_id is not None or not (permanent or temporary):
+                            raise
+
+                        error = exc.detail if temporary else f"{exc.__class__.__name__}: {exc}"
+                        logger.warning("Skipping unavailable listing %s: %s", car["model"], error)
+                        if permanent:
+                            mark_slot_failure(slot, int(car["id"]), error, permanent=True)
+                        else:
+                            deferred_car_ids.add(int(car["id"]))
+                            with db_connect() as connection:
+                                connection.execute(
+                                    "UPDATE cars SET status='pending', last_error=? WHERE id=?",
+                                    (error[:1000], int(car["id"])),
+                                )
+                                connection.execute(
+                                    """
+                                    UPDATE publish_slots
+                                    SET status='failed', car_id=NULL, last_error=?, retry_at=NULL
+                                    WHERE slot_key=?
+                                    """,
+                                    (error[:1000], slot.isoformat()),
+                                )
+                        shutil.rmtree(job_dir, ignore_errors=True)
+                        continue
+                    caption = build_auto_caption(
+                        car,
+                        int(price["rounded_total_rub"]),
+                        page_details,
+                    )
+                    metadata = {
+                        "job_id": job_id,
+                        "page_url": car["page_url"],
+                        "created_at": int(time.time()),
+                        "public_base_url": get_public_base_url(),
+                        "photos": photos,
+                        "page_details": page_details,
+                        "auto_publish": True,
+                        "car_id": int(car["id"]),
+                        "slot": slot.isoformat(),
+                        "cny_rub": cny_rub,
+                        "eur_rub": eur_rub,
+                        "rounded_total_rub": int(price["rounded_total_rub"]),
+                    }
+                    (job_dir / "metadata.json").write_text(
+                        json.dumps(metadata, ensure_ascii=False, indent=2),
+                        encoding="utf-8",
+                    )
+
+                if VK_AUTO_PUBLISH_ENABLED and vk_post_id is None:
+                    vk_post_id = await send_vk_post_from_job(
+                        job_id,
+                        caption,
+                        deduplication_key=f"{slot.isoformat()}:{int(car['id'])}",
+                    )
+                    mark_vk_delivery(slot, int(car["id"]), vk_post_id)
+                    logger.info(
+                        "Auto-published %s to VK for slot %s; VK post ID: %s",
+                        car["model"], slot.isoformat(), vk_post_id,
+                    )
+
+                message_ids = await send_album_from_job(job_id, caption)
+                mark_slot_success(
+                    slot,
+                    int(car["id"]),
+                    message_ids,
+                    vk_post_id,
+                )
+                try:
+                    save_instagram_album(job_dir, car, int(price["rounded_total_rub"]), message_ids)
+                except Exception:
+                    logger.exception("Could not archive confirmed Telegram album for Instagram")
+                logger.info(
+                    "Auto-published %s for slot %s; Telegram IDs: %s; VK ID: %s",
+                    car["model"], slot.isoformat(), message_ids, vk_post_id,
+                )
+            except SourceTemporarilyUnavailable as exc:
+                logger.warning("Source unavailable for slot %s: %s", slot.isoformat(), exc.detail)
+                mark_slot_failure(slot, int(car["id"]), exc.detail, source_unavailable=True)
+            except TelegramDeliveryUncertainError as exc:
+                logger.exception("Telegram delivery status is uncertain")
+                mark_slot_uncertain(slot, int(car["id"]), str(exc))
+            except Exception as exc:
+                logger.exception("Automatic publication failed")
+                mark_slot_failure(
+                    slot,
+                    int(car["id"]),
+                    f"{exc.__class__.__name__}: {str(exc)[:900]}",
+                    preserve_car=vk_post_id is not None,
+                )
+            finally:
+                gc.collect()
+            return
 
 
 async def scheduler_loop() -> None:
