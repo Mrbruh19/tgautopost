@@ -1,5 +1,5 @@
 {
-  "source_file": "俄文二手车在售表13.12.2026(1).xls",
+  "source_file": "俄文二手车在售表18.12.2026.xls",
   "replace_active_queue": true,
   "stock_history": [
     {
@@ -1859,6 +1859,66 @@
       "status": "Готово",
       "transmission": "7-ступенчатая роботизированная DCT",
       "publish_priority": 0
+    },
+    {
+      "source_row": 23,
+      "page_url": "http://avtomirhrb.ru/?car_1/3258.html",
+      "stock_number": "007792",
+      "model": "Honda XRV",
+      "configuration": "2023 1.5L Trend Edition",
+      "production_year": 2022,
+      "production_month": 10,
+      "mileage_km": 23000,
+      "body_color": "Желтый",
+      "interior_color": "Черный",
+      "paint_condition": "Покраска под толщиномер правой задней двери",
+      "horsepower": 124,
+      "price_cny": 119800,
+      "engine_cc": 1498,
+      "engine_display": "бензиновый, 1,5 л",
+      "status": "Готово",
+      "transmission": "вариатор (CVT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 81,
+      "page_url": "http://avtomirhrb.ru/?car_1/3219.html",
+      "stock_number": "045103",
+      "model": "Volkswagen Tharu",
+      "configuration": "2022 280T 2WD Luxury",
+      "production_year": 2022,
+      "production_month": 6,
+      "mileage_km": 40000,
+      "body_color": "Синий",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 150,
+      "price_cny": 139800,
+      "engine_cc": 1395,
+      "engine_display": "бензиновый турбированный, 1,4 л",
+      "status": "Готово",
+      "transmission": "7-ступенчатая роботизированная DSG",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 167,
+      "page_url": "http://avtomirhrb.ru/?car_1/3147.html",
+      "stock_number": "D34381",
+      "model": "Mazda CX-4",
+      "configuration": "2021 2.0L FWD Skyactiv Vitality Edition",
+      "production_year": 2022,
+      "production_month": 8,
+      "mileage_km": 44000,
+      "body_color": "Фиолетовый",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 158,
+      "price_cny": 105800,
+      "engine_cc": 1998,
+      "engine_display": "бензиновый, 2,0 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
     }
   ],
   "excluded_cars": [
@@ -1991,13 +2051,6 @@
     {
       "source_row": 22,
       "page_url": "http://avtomirhrb.ru/?car_1/3125.html",
-      "model": "Honda XRV",
-      "configuration": "2023 1.5L Trend Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 23,
-      "page_url": "http://avtomirhrb.ru/?car_1/3258.html",
       "model": "Honda XRV",
       "configuration": "2023 1.5L Trend Edition",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
@@ -2372,13 +2425,6 @@
       "model": "Volkswagen Tharu",
       "configuration": "2022 280T 2WD Luxury",
       "reason": "Позиция не отмечена как готовая"
-    },
-    {
-      "source_row": 77,
-      "page_url": "http://avtomirhrb.ru/?car_1/3219.html",
-      "model": "Volkswagen Tharu",
-      "configuration": "2022 280T 2WD Luxury",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 78,
@@ -2882,13 +2928,6 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3148.html",
       "model": "Mazda 3",
       "configuration": "2023 2.0L Automatic “Zhiyao” Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 150,
-      "page_url": "http://avtomirhrb.ru/?car_1/3147.html",
-      "model": "Mazda CX-4",
-      "configuration": "2021 2.0L FWD Skyactiv Vitality Edition",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
