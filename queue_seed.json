@@ -1919,6 +1919,306 @@
       "status": "Готово",
       "transmission": "6-ступенчатая автоматическая (AT)",
       "publish_priority": 0
+    },
+    {
+      "source_row": 5,
+      "page_url": "http://avtomirhrb.ru/?car_1/2973.html",
+      "stock_number": "095512",
+      "model": "Kia K3",
+      "configuration": "2023 1.4T Luxury",
+      "production_year": 2023,
+      "production_month": 7,
+      "mileage_km": 37000,
+      "body_color": "Черный",
+      "interior_color": "Черный",
+      "paint_condition": "Покраска под толщиномер правой передней двери",
+      "horsepower": 140,
+      "price_cny": 95800,
+      "engine_cc": 1353,
+      "engine_display": "бензиновый турбированный, 1,4 л",
+      "status": "Готово",
+      "transmission": "7-ступенчатая роботизированная DCT",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 13,
+      "page_url": "http://avtomirhrb.ru/?car_1/3096.html",
+      "stock_number": "066071",
+      "model": "Honda Fit",
+      "configuration": "2021 1.5L Chao Yue Max Edition",
+      "production_year": 2022,
+      "production_month": 6,
+      "mileage_km": 39000,
+      "body_color": "Белый",
+      "interior_color": "Чёрный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 131,
+      "price_cny": 88800,
+      "engine_cc": 1498,
+      "engine_display": "бензиновый, 1,5 л",
+      "status": "Готово",
+      "transmission": "вариатор (CVT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 36,
+      "page_url": "http://avtomirhrb.ru/?car_1/2785.html",
+      "stock_number": "008236",
+      "model": "Honda Envix",
+      "configuration": "2022 180T Comfort Edition",
+      "production_year": 2023,
+      "production_month": 1,
+      "mileage_km": 18000,
+      "body_color": "Синий",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 122,
+      "price_cny": 75800,
+      "engine_cc": 988,
+      "engine_display": "бензиновый турбированный, 1,0 л",
+      "status": "Готово",
+      "transmission": "вариатор (CVT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 43,
+      "page_url": "http://avtomirhrb.ru/?car_1/3164.html",
+      "stock_number": "056730",
+      "model": "Volkswagen Bora",
+      "configuration": "2023 280T Zunxing Edition",
+      "production_year": 2022,
+      "production_month": 6,
+      "mileage_km": 18000,
+      "body_color": "Желтый",
+      "interior_color": "Чёрный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 150,
+      "price_cny": 102800,
+      "engine_cc": 1395,
+      "engine_display": "бензиновый турбированный, 1,4 л",
+      "status": "Готово",
+      "transmission": "7-ступенчатая роботизированная DSG",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 97,
+      "page_url": "http://avtomirhrb.ru/?car_1/2940.html",
+      "stock_number": "143198",
+      "model": "Volkswagen Lavida",
+      "configuration": "2024 1.5L Automatic Starry Sky Five Million Edition",
+      "production_year": 2023,
+      "production_month": 11,
+      "mileage_km": 16000,
+      "body_color": "Черный",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 110,
+      "price_cny": 86800,
+      "engine_cc": 1498,
+      "engine_display": "бензиновый, 1,5 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 141,
+      "page_url": "http://avtomirhrb.ru/?car_1/2862.html",
+      "stock_number": "893885",
+      "model": "Mercedes-Benz C-Class",
+      "configuration": "2021 C200L Fashion Sport",
+      "production_year": 2021,
+      "production_month": 5,
+      "mileage_km": 39000,
+      "body_color": "Серый",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 156,
+      "price_cny": 159800,
+      "engine_cc": 1497,
+      "engine_display": "бензиновый турбированный, 1,5 л",
+      "status": "Готово",
+      "transmission": "9-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 142,
+      "page_url": "http://avtomirhrb.ru/?car_1/3008.html",
+      "stock_number": "861674",
+      "model": "Mercedes-Benz C-Class",
+      "configuration": "2021 C200L Fashion Sport",
+      "production_year": 2021,
+      "production_month": 3,
+      "mileage_km": 54000,
+      "body_color": "Синий",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 156,
+      "price_cny": 155800,
+      "engine_cc": 1497,
+      "engine_display": "бензиновый турбированный, 1,5 л",
+      "status": "Готово",
+      "transmission": "9-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 163,
+      "page_url": "http://avtomirhrb.ru/?car_1/3109.html",
+      "stock_number": "241966",
+      "model": "Mazda 3",
+      "configuration": "2022 2.0L Automatic “Zhiya” Edition",
+      "production_year": 2022,
+      "production_month": 7,
+      "mileage_km": 10000,
+      "body_color": "Серый",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 158,
+      "price_cny": 99800,
+      "engine_cc": 1998,
+      "engine_display": "бензиновый, 2,0 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 172,
+      "page_url": "http://avtomirhrb.ru/?car_1/3235.html",
+      "stock_number": "524972",
+      "model": "Mazda CX-5",
+      "configuration": "2024 2.0L AT 2WD Smart",
+      "production_year": 2023,
+      "production_month": 10,
+      "mileage_km": 22000,
+      "body_color": "Черный",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 155,
+      "price_cny": 145800,
+      "engine_cc": 1998,
+      "engine_display": "бензиновый атмосферный, 2,0 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 188,
+      "page_url": "http://avtomirhrb.ru/?car_1/2995.html",
+      "stock_number": "030682",
+      "model": "Mazda CX-50",
+      "configuration": "2023 2.0L Leading Edition",
+      "production_year": 2024,
+      "production_month": 1,
+      "mileage_km": 49000,
+      "body_color": "Белый",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 155,
+      "price_cny": 149800,
+      "engine_cc": 1998,
+      "engine_display": "бензиновый, 2,0 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 190,
+      "page_url": "http://avtomirhrb.ru/?car_1/3173.html",
+      "stock_number": "025223",
+      "model": "Mazda CX-50",
+      "configuration": "2023 2.0L Leading Edition",
+      "production_year": 2023,
+      "production_month": 6,
+      "mileage_km": 12000,
+      "body_color": "Желтый",
+      "interior_color": "Чёрный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 155,
+      "price_cny": 165800,
+      "engine_cc": 1998,
+      "engine_display": "бензиновый, 2,0 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 194,
+      "page_url": "http://avtomirhrb.ru/?car_1/3036.html",
+      "stock_number": "024766",
+      "model": "Nissan Qashqai",
+      "configuration": "2022 2.0L Luxury Navigation Edition",
+      "production_year": 2023,
+      "production_month": 4,
+      "mileage_km": 27000,
+      "body_color": "Желтый",
+      "interior_color": "Черный",
+      "paint_condition": "Покраска под толщиномер правой задней двери",
+      "horsepower": 140,
+      "price_cny": 92800,
+      "engine_cc": 1997,
+      "engine_display": "бензиновый, 2,0 л",
+      "status": "Готово",
+      "transmission": "вариатор (CVT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 202,
+      "page_url": "http://avtomirhrb.ru/?car_1/3204.html",
+      "stock_number": "169065",
+      "model": "Subaru Forester",
+      "configuration": "2022 2.0i Flagship Edition EyeSight",
+      "production_year": 2022,
+      "production_month": 9,
+      "mileage_km": 27000,
+      "body_color": "Черный",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 154,
+      "price_cny": 229800,
+      "engine_cc": 1995,
+      "engine_display": "бензиновый оппозитный, 2,0 л",
+      "status": "Готово",
+      "transmission": "вариатор Lineartronic (CVT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 220,
+      "page_url": "http://avtomirhrb.ru/?car_1/3136.html",
+      "stock_number": "098503",
+      "model": "Jetta VS5",
+      "configuration": "2023 280TAutomaticJoy Edition",
+      "production_year": 2023,
+      "production_month": 11,
+      "mileage_km": 43000,
+      "body_color": "Серый",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 150,
+      "price_cny": 85800,
+      "engine_cc": 1395,
+      "engine_display": "бензиновый турбированный, 1,4 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая автоматическая (AT)",
+      "publish_priority": 0
+    },
+    {
+      "source_row": 242,
+      "page_url": "http://avtomirhrb.ru/?car_1/3077.html",
+      "stock_number": "094175",
+      "model": "Chevrolet Monza",
+      "configuration": "2023 1.5L Dual-Clutch “Yuexiang” Edition",
+      "production_year": 2022,
+      "production_month": 8,
+      "mileage_km": 40000,
+      "body_color": "Серый",
+      "interior_color": "Черный",
+      "paint_condition": "Оригинальный цвет",
+      "horsepower": 113,
+      "price_cny": 56800,
+      "engine_cc": 1485,
+      "engine_display": "бензиновый, 1,5 л",
+      "status": "Готово",
+      "transmission": "6-ступенчатая роботизированная DCT",
+      "publish_priority": 0
     }
   ],
   "excluded_cars": [
@@ -1941,13 +2241,6 @@
       "page_url": "http://avtomirhrb.ru/?car_1/2968.html",
       "model": "Kia K3",
       "configuration": "2024 1.5L Luxury Smart Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 5,
-      "page_url": "http://avtomirhrb.ru/?car_1/2973.html",
-      "model": "Kia K3",
-      "configuration": "2023 1.4T Luxury",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
@@ -1983,13 +2276,6 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3231.html",
       "model": "Hyundai ix35",
       "configuration": "2021 240T Leading Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 12,
-      "page_url": "http://avtomirhrb.ru/?car_1/3096.html",
-      "model": "Honda Fit",
-      "configuration": "2021 1.5L Chao Yue Max Edition",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
@@ -2119,13 +2405,6 @@
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
-      "source_row": 33,
-      "page_url": "http://avtomirhrb.ru/?car_1/2785.html",
-      "model": "Honda Envix",
-      "configuration": "2022 180T Comfort Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
       "source_row": 34,
       "page_url": "http://avtomirhrb.ru/?car_1/3073.html",
       "model": "Honda Civic",
@@ -2166,13 +2445,6 @@
       "model": "Volkswagen Golf",
       "configuration": "2023 280TSI DSG R-Line Lite",
       "reason": "Позиция не отмечена как готовая"
-    },
-    {
-      "source_row": 40,
-      "page_url": "http://avtomirhrb.ru/?car_1/3164.html",
-      "model": "Volkswagen Bora",
-      "configuration": "2023 280T Zunxing Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 41,
@@ -2525,13 +2797,6 @@
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
-      "source_row": 92,
-      "page_url": "http://avtomirhrb.ru/?car_1/2940.html",
-      "model": "Volkswagen Lavida",
-      "configuration": "2024 1.5L Automatic Starry Sky Five Million Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
       "source_row": 93,
       "page_url": "http://avtomirhrb.ru/?car_1/3167.html",
       "model": "Volkswagen Lamando L",
@@ -2749,20 +3014,6 @@
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
-      "source_row": 124,
-      "page_url": "http://avtomirhrb.ru/?car_1/2862.html",
-      "model": "Mercedes-Benz C-Class",
-      "configuration": "2021 C200L Fashion Sport",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 125,
-      "page_url": "http://avtomirhrb.ru/?car_1/3008.html",
-      "model": "Mercedes-Benz C-Class",
-      "configuration": "2021 C200L Fashion Sport",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
       "source_row": 126,
       "page_url": "http://avtomirhrb.ru/?car_1/2240.html",
       "model": "Mercedes-Benz GLA",
@@ -2861,13 +3112,6 @@
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
-      "source_row": 140,
-      "page_url": "http://avtomirhrb.ru/?car_1/3173.html",
-      "model": "AUDI Q3",
-      "configuration": "2023 35T Fashion Dynamic Edition",
-      "reason": "Позиция не отмечена как готовая"
-    },
-    {
       "source_row": 141,
       "page_url": "http://avtomirhrb.ru/?car_1/3229.html",
       "model": "AUDI Q3",
@@ -2900,13 +3144,6 @@
       "page_url": "http://avtomirhrb.ru/?car_1/2418.html",
       "model": "AUDI А3L",
       "configuration": "2022 35T RS Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 146,
-      "page_url": "http://avtomirhrb.ru/?car_1/3109.html",
-      "model": "Mazda 3",
-      "configuration": "2022 2.0L Automatic “Zhiya” Edition",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
@@ -2947,13 +3184,6 @@
     {
       "source_row": 153,
       "page_url": "http://avtomirhrb.ru/?car_1/3186.html",
-      "model": "Mazda CX-5",
-      "configuration": "2024 2.0L AT 2WD Smart",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 154,
-      "page_url": "http://avtomirhrb.ru/?car_1/3235.html",
       "model": "Mazda CX-5",
       "configuration": "2024 2.0L AT 2WD Smart",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
@@ -3050,32 +3280,11 @@
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
-      "source_row": 168,
-      "page_url": "http://avtomirhrb.ru/?car_1/2995.html",
-      "model": "Mazda CX-50",
-      "configuration": "2023 2.0L Leading Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
       "source_row": 169,
       "page_url": "http://avtomirhrb.ru/?car_1/3256.html",
       "model": "Mazda CX-50",
       "configuration": "2023 2.0L Lingxing Edition",
       "reason": "Позиция не отмечена как готовая"
-    },
-    {
-      "source_row": 170,
-      "page_url": "http://avtomirhrb.ru/?car_1/3173.html",
-      "model": "Mazda CX-50",
-      "configuration": "2023 2.0L Leading Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 171,
-      "page_url": "http://avtomirhrb.ru/?car_1/3036.html",
-      "model": "Nissan Qashqai",
-      "configuration": "2022 2.0L Luxury Navigation Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 172,
@@ -3129,13 +3338,6 @@
     {
       "source_row": 179,
       "page_url": "http://avtomirhrb.ru/?car_1/3034.html",
-      "model": "Subaru Forester",
-      "configuration": "2022 2.0i Flagship Edition EyeSight",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 180,
-      "page_url": "http://avtomirhrb.ru/?car_1/3204.html",
       "model": "Subaru Forester",
       "configuration": "2022 2.0i Flagship Edition EyeSight",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
@@ -3222,13 +3424,6 @@
       "page_url": "http://avtomirhrb.ru/?car_1/3213.html",
       "model": "GAC Trumpchi M6",
       "configuration": "2021 270T AT Luxury Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
-    },
-    {
-      "source_row": 193,
-      "page_url": "http://avtomirhrb.ru/?car_1/3136.html",
-      "model": "Jetta VS5",
-      "configuration": "2023 280TAutomaticJoy Edition",
       "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
@@ -3328,13 +3523,6 @@
       "model": "Chevrolet Monza",
       "configuration": "2023 1.5L Dual-Clutch “Yuexiang” Edition",
       "reason": "Позиция не отмечена как готовая"
-    },
-    {
-      "source_row": 209,
-      "page_url": "http://avtomirhrb.ru/?car_1/3077.html",
-      "model": "Chevrolet Monza",
-      "configuration": "2023 1.5L Dual-Clutch “Yuexiang” Edition",
-      "reason": "Не отобран для очереди при сверке истории и характеристик"
     },
     {
       "source_row": 210,
