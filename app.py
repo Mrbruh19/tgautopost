@@ -84,6 +84,7 @@ CONTENT_AUTO_PUBLISH_ENABLED = os.getenv(
     "CONTENT_AUTO_PUBLISH_ENABLED", "true"
 ).strip().lower() in {"1", "true", "yes", "on"}
 CONTENT_PUBLISH_TIME = os.getenv("CONTENT_PUBLISH_TIME", "10:00").strip()
+CONTENT_ALTERNATE_DAYS_START = date(2026, 12, 30)
 CONTENT_PUBLISH_WEEKDAYS = tuple(
     int(value.strip())
     for value in os.getenv("CONTENT_PUBLISH_WEEKDAYS", "0,3,5").split(",")
@@ -1334,7 +1335,11 @@ def parse_schedule_time(value: str) -> tuple[int, int]:
 
 
 def scheduled_content_slot_for_day(day: date) -> datetime | None:
-    if day.weekday() not in CONTENT_PUBLISH_WEEKDAYS:
+    days_since_start = (day - CONTENT_ALTERNATE_DAYS_START).days
+    if days_since_start < 0:
+        if day.weekday() not in CONTENT_PUBLISH_WEEKDAYS:
+            return None
+    elif days_since_start % 2 != 0:
         return None
     hour, minute = parse_schedule_time(CONTENT_PUBLISH_TIME)
     timezone = ZoneInfo(AUTO_PUBLISH_TZ)
@@ -3127,12 +3132,12 @@ async def scheduler_loop() -> None:
     timezone = ZoneInfo(AUTO_PUBLISH_TZ)
     logger.info(
         "Automatic publisher started: cars from %s at %s; useful posts at %s "
-        "on weekdays %s; one rotating weekly top at %s on weekday %s, "
+        "(every two days from %s); one rotating weekly top at %s on weekday %s, "
         "cycle starts %s (%s)",
         AUTO_PUBLISH_START_DATE,
         AUTO_PUBLISH_TIMES,
         CONTENT_PUBLISH_TIME,
-        CONTENT_PUBLISH_WEEKDAYS,
+        CONTENT_ALTERNATE_DAYS_START,
         WEEKLY_TOP_PUBLISH_TIME,
         WEEKLY_TOP_PUBLISH_WEEKDAY,
         WEEKLY_TOP_CYCLE_START_DATE,
@@ -3247,6 +3252,8 @@ async def health() -> dict:
         "times": list(AUTO_PUBLISH_TIMES),
         "content_time": CONTENT_PUBLISH_TIME,
         "content_weekdays": list(CONTENT_PUBLISH_WEEKDAYS),
+        "content_interval_days": 2,
+        "content_interval_start": CONTENT_ALTERNATE_DAYS_START.isoformat(),
         "weekly_top_time": WEEKLY_TOP_PUBLISH_TIME,
         "weekly_top_weekday": WEEKLY_TOP_PUBLISH_WEEKDAY,
         "weekly_top_cycle_start_date": WEEKLY_TOP_CYCLE_START_DATE.isoformat(),
